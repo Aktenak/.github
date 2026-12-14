@@ -12,18 +12,22 @@ Hesap istemeyen, internetsiz çalışan uygulamalar.
 
 ### Uygulamalar
 
-| Uygulama | Platform |
-|---|---|
-| [Takvim](https://aktenak.tech/projeler/takvim/) | Windows · Android |
-| [Habit Tracker](https://aktenak.tech/projeler/habit-tracker/) | Windows · Android |
-| Dosya Dolabı | Android |
-| Pati | Windows |
+| Uygulama | Platform | Kaynak kod |
+|---|---|---|
+| [Takvim](https://aktenak.tech/projeler/takvim/) | Windows · Android | [masaüstü](https://github.com/tungarix/takvim) · [Android](https://github.com/tungarix/takvim-mobil) |
+| [Habit Tracker](https://aktenak.tech/projeler/habit-tracker/) | Windows · Android | [masaüstü](https://github.com/tungarix/habit-tracker) · [Android](https://github.com/tungarix/habit-tracker-mobil) |
+| [Dosya Dolabı](https://aktenak.tech/projeler/dosya-dolabi/) | Android | [dosya-dolabi](https://github.com/Aktenak/dosya-dolabi) |
+| [Pati](https://aktenak.tech/projeler/pati/) | Windows | [pati](https://github.com/Aktenak/pati) |
 
 Tüm projeler ve oyunlar: [aktenak.tech](https://aktenak.tech)
 
-### Yapay zekâ: Kağan
+### Yapay zekâ: Kağan-Yıldırım
 
-Türkçe kişisel asistan modeli. 4B parametre, Qwen3.5 tabanlı, kendi bilgisayarında (8 GB ekran kartı) çalışır. Araç kullanır, mail gönderme ya da dosya silme gibi riskli işlerde onay ister, bilmediğini uydurmamaya eğitilir. Her sürüm aynı sınavla ölçülür; zayıf kaldığı yerler de yazılır.
+Türkçe kişisel asistan modeli. 4B parametre, Qwen3.5 tabanlı, kendi bilgisayarında (8 GB ekran kartı) çalışır.
+
+- Araç kullanır; mail gönderme ya da dosya silme gibi riskli işlerde onay ister.
+- Bilmediğini uydurmamaya eğitilir.
+- Her sürüm aynı sınavla ölçülür; zayıf kaldığı yerler de yazılır.
 
 ### Bağlantılar
 
