@@ -12,7 +12,7 @@ Hesap istemeyen, internetsiz çalışan uygulamalar.
 
 ### Uygulamalar
 
-| | |
+| Uygulama | Platform |
 |---|---|
 | [Takvim](https://aktenak.tech/projeler/takvim/) | Windows · Android |
 | [Habit Tracker](https://aktenak.tech/projeler/habit-tracker/) | Windows · Android |
