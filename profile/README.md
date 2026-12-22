@@ -18,12 +18,15 @@ Hesap istemeyen, internetsiz çalışan uygulamalar.
 | [Habit Tracker](https://aktenak.tech/projeler/habit-tracker/) | Windows · Android | [masaüstü](https://github.com/tungarix/habit-tracker) · [Android](https://github.com/tungarix/habit-tracker-mobil) |
 | [Dosya Dolabı](https://aktenak.tech/projeler/dosya-dolabi/) | Android | [dosya-dolabi](https://github.com/Aktenak/dosya-dolabi) |
 | [Pati](https://aktenak.tech/projeler/pati/) | Windows | [pati](https://github.com/Aktenak/pati) |
+| [Kağan](https://aktenak.tech/projeler/kagan/) (deneme sürümü) | Windows | kapalı · [indir](https://github.com/Aktenak/kagan/releases/latest) |
 
 Tüm projeler ve oyunlar: [aktenak.tech](https://aktenak.tech)
 
-### Yapay zekâ: Kağan-Yıldırım
+### Yapay zekâ: Kağan ve Yıldırım
 
-Türkçe kişisel asistan modeli. 4B parametre, Qwen3.5 tabanlı, kendi bilgisayarında (8 GB ekran kartı) çalışır.
+**Kağan**, bilgisayarında çalışan Türkçe yapay zekâ asistanı: [Windows için indir](https://github.com/Aktenak/kagan/releases/latest).
+
+**Yıldırım**, Kağan'ın modeli: 4B parametre, Qwen3.5 tabanlı, 8 GB ekran kartında çalışır. [Hugging Face](https://huggingface.co/Aktenak/Kagan-Yildirim-4B) (CC BY-NC 4.0) · [ölçümler](https://aktenak.tech/yildirim-benchmark/)
 
 - Araç kullanır; mail gönderme ya da dosya silme gibi riskli işlerde onay ister.
 - Bilmediğini uydurmamaya eğitilir.
