@@ -14,8 +14,8 @@ Hesap istemeyen, internetsiz çalışan uygulamalar.
 
 | Uygulama | Platform | Kaynak kod |
 |---|---|---|
-| [Takvim](https://aktenak.tech/projeler/takvim/) | Windows · Android | [masaüstü](https://github.com/tungarix/takvim) · [Android](https://github.com/tungarix/takvim-mobil) |
-| [Habit Tracker](https://aktenak.tech/projeler/habit-tracker/) | Windows · Android | [masaüstü](https://github.com/tungarix/habit-tracker) · [Android](https://github.com/tungarix/habit-tracker-mobil) |
+| [Takvim](https://aktenak.tech/projeler/takvim/) | Windows · Android | [masaüstü](https://github.com/Aktenak/takvim) · [Android](https://github.com/Aktenak/takvim-mobil) |
+| [Habit Tracker](https://aktenak.tech/projeler/habit-tracker/) | Windows · Android | [masaüstü](https://github.com/Aktenak/habit-tracker) · [Android](https://github.com/Aktenak/habit-tracker-mobil) |
 | [Dosya Dolabı](https://aktenak.tech/projeler/dosya-dolabi/) | Android | [dosya-dolabi](https://github.com/Aktenak/dosya-dolabi) |
 | [Pati](https://aktenak.tech/projeler/pati/) | Windows | [pati](https://github.com/Aktenak/pati) |
 | [Kağan](https://aktenak.tech/projeler/kagan/) (deneme sürümü) | Windows | kapalı · [indir](https://github.com/Aktenak/kagan/releases/latest) |
