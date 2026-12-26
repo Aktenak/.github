@@ -18,7 +18,7 @@ Hesap istemeyen, internetsiz çalışan uygulamalar.
 | [Habit Tracker](https://aktenak.tech/projeler/habit-tracker/) | Windows · Android | [masaüstü](https://github.com/Aktenak/habit-tracker) · [Android](https://github.com/Aktenak/habit-tracker-mobil) |
 | [Dosya Dolabı](https://aktenak.tech/projeler/dosya-dolabi/) | Android | [dosya-dolabi](https://github.com/Aktenak/dosya-dolabi) |
 | [Pati](https://aktenak.tech/projeler/pati/) | Windows | [pati](https://github.com/Aktenak/pati) |
-| [Kağan](https://aktenak.tech/projeler/kagan/) (deneme sürümü) | Windows | kapalı · [indir](https://github.com/Aktenak/kagan/releases/latest) |
+| [Kağan](https://aktenak.tech/projeler/kagan/) (deneme sürümü) | Windows | [kagan](https://github.com/Aktenak/kagan) (PolyForm Shield) · [indir](https://github.com/Aktenak/kagan/releases/latest) |
 | [Kokpit](https://aktenak.tech/projeler/kokpit/) (erken sürüm) | Windows | [kokpit](https://github.com/Aktenak/kokpit) |
 
 Tüm projeler ve oyunlar: [aktenak.tech](https://aktenak.tech)
